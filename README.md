@@ -80,3 +80,5 @@ publish\installer\LidGuard-Setup.exe
 ## Project status
 
 This project is intended to be shared freely for inspection and use. If code signing becomes available later, the same source repository can continue to be used while signed releases are published separately.
+
+Built by Hrushikesh Vadde · [LinkedIn](https://www.linkedin.com/in/vadde-sai-hrushikesh/)
